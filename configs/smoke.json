@@ -1,0 +1,11 @@
+{
+  "total_timesteps": 1024,
+  "n_envs": 1,
+  "n_steps": 128,
+  "batch_size": 64,
+  "n_epochs": 1,
+  "eval_every": 1024,
+  "eval_episodes": 1,
+  "max_episode_steps": 500,
+  "stuck_steps": 150
+}

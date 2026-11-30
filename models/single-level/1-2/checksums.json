@@ -1,0 +1,47 @@
+{
+  "README.md": {
+    "bytes": 2999,
+    "md5": "22f3302c94afcc2e2fc145a7d4b0aca9",
+    "sha256": "6f4961c716b19be291d5462ab2c5a662d60e1e75f1d9589cbf94dbe927c6bfa2"
+  },
+  "accept_cpu_5.json": {
+    "bytes": 1398,
+    "md5": "2dc1f8a9cad618f9a5d4689550bf1b38",
+    "sha256": "1850d8c91378edbc53d9a8be5ec41c448c575eb75d1a78fc8627fa914736dd83"
+  },
+  "accept_gpu_3.json": {
+    "bytes": 922,
+    "md5": "0f6d733022143eab790f87339a2758c3",
+    "sha256": "eeb45594e4a52049c61cf522c53f6ba2f69def3d7533197ae5ee5c812728c2fa"
+  },
+  "config.json": {
+    "bytes": 1755,
+    "md5": "097eb63aeca8de283488750112c8b774",
+    "sha256": "80c879a63b90df3290c59b3aca65534464bb5f6d247af52729b963078fc1949f"
+  },
+  "model.zip": {
+    "bytes": 20529034,
+    "md5": "d9054a527a4d41cd2a361fd352584e2a",
+    "sha256": "09798465e8b2083f5d84cd0e265015f4c07237c00cdfbaead8aeff467e2e6d05"
+  },
+  "recheck_gpu_3.json": {
+    "bytes": 922,
+    "md5": "0f6d733022143eab790f87339a2758c3",
+    "sha256": "eeb45594e4a52049c61cf522c53f6ba2f69def3d7533197ae5ee5c812728c2fa"
+  },
+  "reference_stochastic_10.json": {
+    "bytes": 2599,
+    "md5": "e480a42d753da92dfc4dca8c1ec2cb10",
+    "sha256": "23c731dc9609bd00302a00b98d3fd8dfe97158d0c4948057ea8d0db060d117c3"
+  },
+  "replay.mp4": {
+    "bytes": 254001,
+    "md5": "2fa177e712021149330d2fdfa556255b",
+    "sha256": "656cc87e89730ca5796e98beb5774c630e68585fb9bb974b98ff031225201474"
+  },
+  "verify_cpu_1.json": {
+    "bytes": 446,
+    "md5": "6b61f5b571b67a4c234d3bf431848c57",
+    "sha256": "1ba1c66ff8ece015847686817ed90126198b640372301507e083fcad9bd20f66"
+  }
+}

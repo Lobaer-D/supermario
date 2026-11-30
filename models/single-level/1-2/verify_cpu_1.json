@@ -1,0 +1,22 @@
+{
+  "episodes": [
+    {
+      "seed": 12111,
+      "reward": 204.105,
+      "length": 389,
+      "max_x": 3161,
+      "success": true,
+      "reason": "success",
+      "start_x": 40,
+      "failure_type": null,
+      "raw_reward": 2851.0
+    }
+  ],
+  "success_rate": 1.0,
+  "mean_reward": 204.105,
+  "mean_max_x": 3161.0,
+  "mean_length": 389.0,
+  "deterministic": true,
+  "stopped_by_user": false,
+  "failures_by_type": {}
+}

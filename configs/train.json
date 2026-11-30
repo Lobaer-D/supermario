@@ -1,0 +1,12 @@
+{
+  "env_id": "SuperMarioBros-1-1-v0",
+  "total_timesteps": 2000000,
+  "n_envs": 4,
+  "n_steps": 512,
+  "batch_size": 256,
+  "n_epochs": 4,
+  "eval_every": 100352,
+  "eval_episodes": 5,
+  "device": "auto",
+  "seed": 42
+}

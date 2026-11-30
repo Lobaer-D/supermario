@@ -1,0 +1,30 @@
+{
+  "model": "runs\\adaptive-memory-v1\\best_model.zip",
+  "episodes_tried": 8,
+  "records": [
+    {
+      "path": "runs\\pit-failure-data\\failure_000.npz",
+      "seed": 200002,
+      "policy_seed": 1200002,
+      "length": 247,
+      "max_x": 1151,
+      "failure_type": "pit"
+    },
+    {
+      "path": "runs\\pit-failure-data\\failure_001.npz",
+      "seed": 200005,
+      "policy_seed": 1200005,
+      "length": 152,
+      "max_x": 1149,
+      "failure_type": "pit"
+    },
+    {
+      "path": "runs\\pit-failure-data\\failure_002.npz",
+      "seed": 200007,
+      "policy_seed": 1200007,
+      "length": 255,
+      "max_x": 1413,
+      "failure_type": "pit"
+    }
+  ]
+}

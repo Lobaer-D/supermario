@@ -1,0 +1,66 @@
+{
+  "episodes": [
+    {
+      "seed": 12028,
+      "reward": 204.3,
+      "length": 350,
+      "max_x": 3161,
+      "success": true,
+      "reason": "success",
+      "start_x": 40,
+      "failure_type": null,
+      "raw_reward": 3062.0
+    },
+    {
+      "seed": 12029,
+      "reward": 204.3,
+      "length": 350,
+      "max_x": 3161,
+      "success": true,
+      "reason": "success",
+      "start_x": 40,
+      "failure_type": null,
+      "raw_reward": 3062.0
+    },
+    {
+      "seed": 12030,
+      "reward": 204.3,
+      "length": 350,
+      "max_x": 3161,
+      "success": true,
+      "reason": "success",
+      "start_x": 40,
+      "failure_type": null,
+      "raw_reward": 3062.0
+    },
+    {
+      "seed": 12031,
+      "reward": 204.3,
+      "length": 350,
+      "max_x": 3161,
+      "success": true,
+      "reason": "success",
+      "start_x": 40,
+      "failure_type": null,
+      "raw_reward": 3062.0
+    },
+    {
+      "seed": 12032,
+      "reward": 204.3,
+      "length": 350,
+      "max_x": 3161,
+      "success": true,
+      "reason": "success",
+      "start_x": 40,
+      "failure_type": null,
+      "raw_reward": 3062.0
+    }
+  ],
+  "success_rate": 1.0,
+  "mean_reward": 204.3,
+  "mean_max_x": 3161.0,
+  "mean_length": 350.0,
+  "deterministic": true,
+  "stopped_by_user": false,
+  "failures_by_type": {}
+}

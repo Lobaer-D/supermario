@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+runs/
+.wheels/
+*.nes
+*.rom
+*.zip
+*.7z
+tmp*/
+.idea/
+.vscode/
+
+# 冻结的单关模型权重需要入库；其余压缩包仍忽略。
+!models/single-level/*/model.zip
